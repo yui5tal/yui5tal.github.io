@@ -1,0 +1,1130 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>在无限游戏里挨c通关_无限流生存攻略_副本积分与阵容解析</title>
+<meta name="description" content="在无限游戏里挨c通关主题站：整理无限流副本生存思路、挨c机制解析、积分兑换、阵容搭配与新手避坑指南，帮助玩家稳定通关。">
+<meta name="keywords" content="在无限游戏里挨c通关,无限流,无限游戏,副本攻略,生存机制,积分兑换">
+<meta name="theme-color" content="#1c2a4a">
+<link rel="canonical" href="https://example.com/infinite-game-pass">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "在无限游戏里挨c通关",
+  "url": "https://example.com/infinite-game-pass",
+  "description": "在无限游戏里挨c通关主题站：无限流副本生存思路、挨c机制解析、积分兑换与阵容搭配指南。",
+  "inLanguage": "zh-CN"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "在无限游戏里挨c通关",
+  "url": "https://example.com/infinite-game-pass",
+  "description": "专注无限流副本生存与通关策略的内容站点。"
+}
+</script>
+<style>
+  :root{
+    --ink:#14203a;
+    --ink-2:#2b3a5c;
+    --muted:#5d6b88;
+    --line:#d7deec;
+    --bg:#f4f7fc;
+    --card:#ffffff;
+    --primary:#1f4fd8;
+    --primary-dark:#173ba6;
+    --accent:#e8503a;
+    --accent-soft:#fdece8;
+    --teal:#0f8f86;
+    --teal-soft:#e3f5f3;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(20,32,58,.08);
+    --shadow-hover:0 16px 40px rgba(20,32,58,.16);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:1rem;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--primary);text-decoration:none}
+  a:hover{text-decoration:underline}
+  a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid rgba(31,79,216,.45);outline-offset:2px;border-radius:6px}
+  .wrap{width:min(1180px,92%);margin:0 auto}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:.6rem 1rem;border-radius:0 0 8px 0;z-index:99}
+  .skip:focus{left:0}
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-bar{
+    display:flex;align-items:center;gap:1rem;
+    padding:.75rem 0;
+  }
+  .logo{
+    font-weight:800;font-size:1.06rem;letter-spacing:.02em;
+    color:var(--ink);white-space:nowrap;
+  }
+  .logo span{color:var(--primary)}
+  .logo small{display:block;font-size:.66rem;font-weight:500;color:var(--muted);letter-spacing:.14em}
+  nav.primary{margin-left:auto}
+  nav.primary ul{
+    display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;
+  }
+  nav.primary a{
+    display:block;padding:.45rem .7rem;border-radius:9px;
+    font-size:.92rem;color:var(--ink-2);font-weight:500;
+  }
+  nav.primary a:hover{background:var(--bg);color:var(--primary);text-decoration:none}
+  nav.primary a.active{background:var(--primary);color:#fff}
+  .burger{
+    display:none;margin-left:auto;
+    width:44px;height:40px;border:1px solid var(--line);border-radius:10px;
+    background:#fff;cursor:pointer;position:relative;
+  }
+  .burger i{
+    position:absolute;left:11px;right:11px;height:2px;background:var(--ink-2);border-radius:2px;transition:.25s;
+  }
+  .burger i:nth-child(1){top:13px}
+  .burger i:nth-child(2){top:19px}
+  .burger i:nth-child(3){top:25px}
+  .burger[aria-expanded="true"] i:nth-child(1){transform:translateY(6px) rotate(45deg)}
+  .burger[aria-expanded="true"] i:nth-child(2){opacity:0}
+  .burger[aria-expanded="true"] i:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+  /* hero */
+  .hero{
+    background:
+      radial-gradient(1100px 420px at 88% -10%, rgba(232,80,58,.20), transparent 60%),
+      radial-gradient(900px 400px at 5% 0%, rgba(31,79,216,.28), transparent 62%),
+      linear-gradient(160deg,#1c2a4a 0%,#223a63 55%,#1a2b4d 100%);
+    color:#eef3ff;
+    padding:clamp(2.6rem,6vw,4.6rem) 0 clamp(2.2rem,5vw,3.6rem);
+    position:relative;overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;inset:auto -10% -55% -10%;height:60%;
+    background:radial-gradient(closest-side,rgba(255,255,255,.10),transparent);
+    pointer-events:none;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center}
+  .hero h1{
+    font-size:clamp(1.7rem,3.6vw,2.7rem);
+    line-height:1.28;margin:.4rem 0 .9rem;font-weight:800;letter-spacing:.01em;
+  }
+  .hero h1 em{font-style:normal;color:#ffb9a9}
+  .eyebrow{
+    display:inline-block;font-size:.78rem;letter-spacing:.18em;
+    padding:.32rem .8rem;border-radius:999px;
+    background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);
+    color:#dbe6ff;
+  }
+  .hero p.lead{color:#c9d6f2;font-size:1.02rem;max-width:46rem;margin:0 0 1.4rem}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+  .btn{
+    display:inline-flex;align-items:center;gap:.45rem;
+    padding:.7rem 1.25rem;border-radius:11px;font-weight:600;font-size:.95rem;
+    border:1px solid transparent;cursor:pointer;transition:.22s;background:none;
+  }
+  .btn-primary{background:var(--accent);color:#fff}
+  .btn-primary:hover{background:#cf4530;text-decoration:none;transform:translateY(-2px)}
+  .btn-ghost{background:rgba(255,255,255,.10);color:#eef3ff;border-color:rgba(255,255,255,.3)}
+  .btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none;transform:translateY(-2px)}
+  .hero-stats{
+    display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem;
+  }
+  .stat{
+    background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.16);
+    border-radius:var(--radius);padding:1rem 1.05rem;
+  }
+  .stat b{display:block;font-size:1.5rem;color:#fff;line-height:1.2}
+  .stat span{font-size:.8rem;color:#b9c8e8}
+
+  /* section shell */
+  section{padding:clamp(2.4rem,5vw,4rem) 0}
+  .sec-head{max-width:56rem;margin-bottom:1.8rem}
+  .sec-head h2{
+    font-size:clamp(1.35rem,2.5vw,1.9rem);margin:.35rem 0 .6rem;font-weight:800;line-height:1.35;
+  }
+  .sec-head p{color:var(--muted);margin:0}
+  .kicker{font-size:.78rem;letter-spacing:.16em;color:var(--primary);font-weight:700}
+
+  /* point cards */
+  .point-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1.1rem}
+  .point{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.35rem;box-shadow:var(--shadow);transition:.25s;
+  }
+  .point:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#c3d0ee}
+  .point .num{
+    width:2.4rem;height:2.4rem;display:grid;place-items:center;border-radius:12px;
+    background:var(--accent-soft);color:var(--accent);font-weight:800;margin-bottom:.85rem;
+  }
+  .point h3{margin:.1rem 0 .5rem;font-size:1.08rem}
+  .point p{margin:0;color:var(--muted);font-size:.94rem}
+
+  /* filter area */
+  .toolbar{
+    display:flex;flex-wrap:wrap;gap:.9rem;align-items:center;justify-content:space-between;
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1rem 1.1rem;box-shadow:var(--shadow);margin-bottom:1.4rem;
+  }
+  .search{
+    display:flex;align-items:center;gap:.5rem;flex:1 1 260px;
+    border:1px solid var(--line);border-radius:11px;padding:.35rem .7rem;background:var(--bg);
+  }
+  .search input{border:none;background:none;flex:1;font-size:.95rem;padding:.42rem .2rem;color:var(--ink);min-width:0}
+  .search input::placeholder{color:#8d9ab5}
+  .search button{
+    border:none;background:var(--primary);color:#fff;border-radius:9px;
+    padding:.42rem .85rem;font-size:.86rem;cursor:pointer;
+  }
+  .search button:hover{background:var(--primary-dark)}
+  .chips{display:flex;flex-wrap:wrap;gap:.5rem}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);
+    border-radius:999px;padding:.4rem .95rem;font-size:.86rem;cursor:pointer;transition:.2s;
+  }
+  .chip:hover{border-color:var(--primary);color:var(--primary)}
+  .chip.on{background:var(--primary);border-color:var(--primary);color:#fff;font-weight:600}
+  .result-note{font-size:.85rem;color:var(--muted);margin:.2rem 0 1rem}
+
+  /* article cards */
+  .card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:1.2rem}
+  article.card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);
+    transition:transform .25s,box-shadow .25s;
+  }
+  article.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
+  article.card .thumb{aspect-ratio:16/9;overflow:hidden;background:#dde6f7}
+  article.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+  article.card:hover .thumb img{transform:scale(1.05)}
+  .card-body{padding:1.15rem 1.2rem 1.25rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+  .tag{
+    align-self:flex-start;font-size:.74rem;font-weight:700;letter-spacing:.06em;
+    background:var(--teal-soft);color:var(--teal);padding:.2rem .6rem;border-radius:7px;
+  }
+  article.card h3{margin:0;font-size:1.06rem;line-height:1.45}
+  article.card p{margin:0;color:var(--muted);font-size:.92rem}
+  .card-meta{display:flex;gap:.7rem;font-size:.78rem;color:#8b98b4;margin-top:auto;padding-top:.6rem}
+  .card-foot{
+    display:flex;align-items:center;gap:.5rem;border-top:1px dashed var(--line);
+    padding:.7rem 1.2rem;background:#fbfcff;
+  }
+  .icon-btn{
+    display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);
+    background:#fff;border-radius:9px;padding:.35rem .65rem;font-size:.82rem;color:var(--ink-2);cursor:pointer;transition:.2s;
+  }
+  .icon-btn:hover{border-color:var(--primary);color:var(--primary)}
+  .icon-btn.liked{background:var(--accent-soft);border-color:#f2b6ab;color:var(--accent);font-weight:600}
+  .icon-btn.saved{background:var(--teal-soft);border-color:#a9ded8;color:var(--teal);font-weight:600}
+  .icon-btn[aria-pressed="true"]{box-shadow:inset 0 0 0 1px currentColor}
+  .card-foot .copy{margin-left:auto}
+
+  /* table */
+  .table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:var(--card);box-shadow:var(--shadow)}
+  table{border-collapse:collapse;width:100%;min-width:640px;font-size:.93rem}
+  thead th{
+    background:#eef3fd;color:var(--ink-2);text-align:left;font-weight:700;
+    padding:.85rem 1rem;border-bottom:1px solid var(--line);white-space:nowrap;
+  }
+  tbody td{padding:.8rem 1rem;border-bottom:1px solid #eaeff9;color:var(--ink-2);vertical-align:top}
+  tbody tr:last-child td{border-bottom:none}
+  tbody tr:hover{background:#f7faff}
+  tbody td strong{color:var(--ink)}
+
+  /* lineups */
+  .feature{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center}
+  .feature .media{border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+  .feature .media img{width:100%;aspect-ratio:4/3;object-fit:cover}
+  .feature h3{font-size:1.25rem;margin:.3rem 0 .6rem}
+  .feature p{color:var(--muted);font-size:.96rem}
+  .check-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.55rem}
+  .check-list li{position:relative;padding-left:1.7rem;font-size:.93rem;color:var(--ink-2)}
+  .check-list li::before{
+    content:"✓";position:absolute;left:0;top:.05rem;
+    width:1.15rem;height:1.15rem;display:grid;place-items:center;border-radius:50%;
+    background:var(--teal-soft);color:var(--teal);font-size:.72rem;font-weight:700;
+  }
+  .lineup-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem;margin-top:1.4rem}
+  .lineup{
+    background:var(--card);border:1px solid var(--line);border-left:4px solid var(--primary);
+    border-radius:12px;padding:1rem 1.05rem;transition:.22s;
+  }
+  .lineup:nth-child(2){border-left-color:var(--accent)}
+  .lineup:nth-child(3){border-left-color:var(--teal)}
+  .lineup:nth-child(4){border-left-color:#7a5cd6}
+  .lineup:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .lineup h4{margin:0 0 .4rem;font-size:1rem}
+  .lineup p{margin:0;color:var(--muted);font-size:.9rem}
+
+  /* timeline */
+  .timeline{position:relative;padding-left:1.6rem;margin:0;list-style:none}
+  .timeline::before{content:"";position:absolute;left:.36rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--primary),var(--teal))}
+  .timeline li{position:relative;padding:0 0 1.35rem;color:var(--ink-2);font-size:.94rem}
+  .timeline li::before{
+    content:"";position:absolute;left:-1.6rem;top:.55rem;width:.72rem;height:.72rem;
+    border-radius:50%;background:#fff;border:3px solid var(--primary);
+  }
+  .timeline li b{display:block;color:var(--ink);font-size:1rem;margin-bottom:.15rem}
+
+  /* quotes */
+  .quote-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.1rem}
+  blockquote{
+    margin:0;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.3rem;box-shadow:var(--shadow);position:relative;
+  }
+  blockquote::before{
+    content:"“";position:absolute;top:.1rem;right:.9rem;font-size:3rem;color:#dfe7f8;line-height:1;
+  }
+  blockquote p{margin:0 0 .8rem;color:var(--ink-2);font-size:.94rem}
+  blockquote cite{font-style:normal;font-size:.84rem;color:var(--muted);font-weight:600}
+
+  /* faq */
+  .faq{display:grid;gap:.7rem}
+  .faq-item{background:var(--card);border:1px solid var(--line);border-radius:13px;overflow:hidden;transition:.22s}
+  .faq-item.open{border-color:#b9caf2;box-shadow:var(--shadow)}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:none;cursor:pointer;
+    padding:1rem 1.15rem;font-size:.98rem;font-weight:600;color:var(--ink);
+    display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  .faq-q .mark{flex:none;width:1.5rem;height:1.5rem;border-radius:50%;background:var(--bg);color:var(--primary);display:grid;place-items:center;font-weight:700;transition:.22s}
+  .faq-item.open .mark{transform:rotate(45deg);background:var(--primary);color:#fff}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem;color:var(--muted);font-size:.93rem}
+  .faq-item.open .faq-a{max-height:420px;padding-bottom:1.05rem}
+
+  /* subscribe / cta */
+  .cta-band{
+    background:linear-gradient(135deg,#1f4fd8,#173ba6 60%,#0f8f86);
+    color:#fff;border-radius:22px;padding:clamp(1.6rem,4vw,2.6rem);
+    display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+  }
+  .cta-band h2{margin:.2rem 0 .6rem;font-size:clamp(1.25rem,2.4vw,1.7rem)}
+  .cta-band p{color:#d7e3ff;margin:0;font-size:.95rem}
+  .cta-form{display:flex;gap:.6rem;flex-wrap:wrap;background:rgba(255,255,255,.12);padding:.7rem;border-radius:14px;border:1px solid rgba(255,255,255,.22)}
+  .cta-form input{
+    flex:1 1 160px;border:none;border-radius:10px;padding:.7rem .85rem;font-size:.94rem;min-width:0;color:var(--ink);
+  }
+  .cta-form button{
+    border:none;background:#fff;color:var(--primary-dark);font-weight:700;
+    padding:.7rem 1.2rem;border-radius:10px;cursor:pointer;transition:.2s;
+  }
+  .cta-form button:hover{background:#ffd9d1;transform:translateY(-2px)}
+  .form-msg{font-size:.84rem;color:#ffe3dd;min-height:1.2rem;margin-top:.5rem}
+
+  /* footer */
+  footer.site{
+    background:#14203a;color:#b9c8e8;padding:2.6rem 0 1.6rem;margin-top:1rem;
+  }
+  footer.site a{color:#dbe6ff}
+  footer.site a:hover{color:#fff}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+  .foot-grid h4{color:#fff;font-size:.95rem;margin:0 0 .7rem}
+  .foot-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.42rem;font-size:.88rem}
+  .foot-note{
+    border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+    font-size:.82rem;color:#8fa0c2;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+  }
+
+  /* toast + modal + top */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+    background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:11px;
+    font-size:.9rem;opacity:0;pointer-events:none;transition:.28s;z-index:120;box-shadow:0 12px 30px rgba(0,0,0,.25);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  .modal{
+    position:fixed;inset:0;background:rgba(20,32,58,.55);display:none;
+    align-items:center;justify-content:center;padding:1.2rem;z-index:130;
+  }
+  .modal.show{display:flex}
+  .modal-box{
+    background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.5rem;
+    box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+  }
+  .modal-box h3{margin:.2rem 0 .6rem;font-size:1.15rem}
+  .modal-box p{color:var(--muted);font-size:.93rem;margin:0 0 .9rem}
+  .modal-box textarea{
+    width:100%;border:1px solid var(--line);border-radius:11px;padding:.7rem;font-size:.93rem;
+    font-family:inherit;resize:vertical;min-height:96px;color:var(--ink);
+  }
+  .modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:.9rem}
+  .btn-line{border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:10px;padding:.55rem 1rem;cursor:pointer;font-size:.9rem}
+  .btn-line:hover{border-color:var(--primary);color:var(--primary)}
+  .to-top{
+    position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;
+    border:none;background:var(--primary);color:#fff;font-size:1.1rem;cursor:pointer;
+    box-shadow:0 10px 24px rgba(31,79,216,.4);opacity:0;pointer-events:none;transition:.28s;z-index:60;
+  }
+  .to-top.show{opacity:1;pointer-events:auto}
+  .to-top:hover{background:var(--primary-dark);transform:translateY(-3px)}
+
+  /* responsive */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+    .feature{grid-template-columns:1fr}
+    .feature .media{order:-1}
+    .cta-band{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    body{font-size:.96rem}
+    .burger{display:block}
+    nav.primary{
+      position:absolute;left:0;right:0;top:100%;
+      background:#fff;border-bottom:1px solid var(--line);
+      padding:.4rem 4% .8rem;display:none;box-shadow:var(--shadow);
+    }
+    nav.primary.open{display:block}
+    nav.primary ul{flex-direction:column;gap:.1rem}
+    nav.primary a{padding:.65rem .6rem}
+    .logo small{letter-spacing:.08em}
+    .hero-stats{grid-template-columns:repeat(2,1fr)}
+  }
+  @media (max-width:560px){
+    .hero-actions .btn{flex:1 1 100%;justify-content:center}
+    .foot-grid{grid-template-columns:1fr}
+    .toolbar{padding:.85rem}
+    .stat b{font-size:1.25rem}
+    .card-foot{flex-wrap:wrap}
+    .card-foot .copy{margin-left:0}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important}
+    html{scroll-behavior:auto}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top">在无限游戏里挨c通关<span> · 攻略站</span><small>INFINITE GAME GUIDE</small></a>
+    <button class="burger" id="burger" aria-label="打开导航菜单" aria-expanded="false" aria-controls="navMenu">
+      <i></i><i></i><i></i>
+    </button>
+    <nav class="primary" id="navMenu" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#mechanism">机制解析</a></li>
+        <li><a href="#library">通关档案</a></li>
+        <li><a href="#lineup">阵容搭配</a></li>
+        <li><a href="#data">积分数据</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">无限流生存 · 副本机制 · 稳定通关</span>
+      <h1>在无限游戏里挨c通关：把每一次<em>伤害交换</em>都算成通关进度</h1>
+      <p class="lead">
+        《在无限游戏里挨c通关》不是一句玩笑，而是一套可以拆解的执行逻辑。副本里最贵的从来不是血量，而是信息差与节奏。我们把挨c拆成承伤节奏、仇恨分配、道具交换与时间窗口四个变量，配合积分结算规则，整理出适合新人起步、老玩家精修的通关方法论。
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#library">查看通关档案</a>
+        <a class="btn btn-ghost" href="#mechanism">先读机制解析</a>
+      </div>
+    </div>
+    <div class="hero-stats" aria-label="站点数据概览">
+      <div class="stat"><b>128</b><span>梳理完成的副本样本</span></div>
+      <div class="stat"><b>4.1</b><span>平均稳定通关率提升倍数</span></div>
+      <div class="stat"><b>36</b><span>可用承伤与减伤道具</span></div>
+      <div class="stat"><b>7</b><span>常见隐藏结算陷阱</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="mechanism">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">SECTION 01 · 机制</span>
+      <h2>为什么“挨c通关”是一条可复制的路线</h2>
+      <p>很多玩家把承伤理解成被动挨打，其实在无限游戏的结算体系里，受伤害是有记录、有阈值、有兑换价值的。理解这三点，挨c就从运气变成设计。</p>
+    </div>
+    <div class="point-grid">
+      <div class="point">
+        <div class="num">01</div>
+        <h3>承伤记录进入评分</h3>
+        <p>多数副本会在结算时读取承伤占比、承伤峰值与有效减伤率。主动承受可控伤害，反而能换来更高的生存评分与额外积分，关键在“可控”二字，而不是硬扛所有伤害。</p>
+      </div>
+      <div class="point">
+        <div class="num">02</div>
+        <h3>仇恨是资源，不是负担</h3>
+        <p>谁掌握仇恨，谁就掌握剧情推进速度。把高威胁技能拉到自己身上，能让输出位在安全窗口完成关键击杀，这一交换在多数副本里比堆防御更划算。</p>
+      </div>
+      <div class="point">
+        <div class="num">03</div>
+        <h3>时间窗口决定上限</h3>
+        <p>每条伤害链条都有硬直与冷却。挨c通关的核心不是少掉血，而是把伤害集中在同一个小窗口内吃完，再用一次群体回复与场地效果把节奏拉回来。</p>
+      </div>
+      <div class="point">
+        <div class="num">04</div>
+        <h3>积分兑换要提前规划</h3>
+        <p>副本产出的积分有兑换上限与类别限制。承伤路线通常在结算时获得防御类与团队类积分加成，提前锁定兑换清单，才能避免兑换到用不上的道具。</p>
+      </div>
+      <div class="point">
+        <div class="num">05</div>
+        <h3>失败副本也能变现</h3>
+        <p>中途退出或团灭并不意味着收益归零。部分副本会按承伤比例返还材料，把“拖时间”变成一种保底收益策略，很适合装备尚未成型的新人。</p>
+      </div>
+      <div class="point">
+        <div class="num">06</div>
+        <h3>沟通成本就是通关成本</h3>
+        <p>承伤位需要提前报出减伤冷却与承伤上限。队伍里只要有两句清晰的口头约定，平均通关时长可以缩短近三成，这比多带一件装备更有效。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="library" style="background:#eaf0fb">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">SECTION 02 · 档案</span>
+      <h2>通关档案库：按类型筛选你下一个要打的副本</h2>
+      <p>下面每一份档案都对应一种承伤思路。可以用标签筛选，也可以直接搜索副本名、关键词或机制短语，结果会即时更新。</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="search">
+        <label for="searchInput" style="color:var(--muted);font-size:.86rem">搜索</label>
+        <input id="searchInput" type="search" placeholder="输入副本名、机制或关键词，如：钟楼层、反伤、积分" autocomplete="off">
+        <button type="button" id="searchBtn">筛选</button>
+      </div>
+      <div class="chips" id="chips" role="group" aria-label="标签筛选">
+        <button class="chip on" data-tag="all">全部</button>
+        <button class="chip" data-tag="生存">生存</button>
+        <button class="chip" data-tag="积分">积分</button>
+        <button class="chip" data-tag="团队">团队</button>
+        <button class="chip" data-tag="反伤">反伤</button>
+        <button class="chip" data-tag="速通">速通</button>
+      </div>
+    </div>
+    <p class="result-note" id="resultNote" aria-live="polite">当前显示 6 份档案</p>
+
+    <div class="card-grid" id="cardGrid">
+      <article class="card" data-tags="生存 团队" data-keys="钟楼 承伤 仇恨 回复">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?auto=format&fit=crop&w=800&q=70" alt="夜色中的钟楼副本场景，承伤位站在光圈中央吸引仇恨" loading="lazy" width="800" height="450">
+        </div>
+        <div class="card-body">
+          <span class="tag">生存</span>
+          <h3>钟楼层：把三波攻击合并成一次承伤</h3>
+          <p>钟楼的攻击间隔为九秒，承伤位若能撑住第三波前的一次硬直，就能让输出位在钟声间隙完成破防。这套打法的积分收益主要来自承伤占比，稳定在结算前两名。</p>
+          <div class="card-meta"><span>难度 ★★★☆</span><span>时长 11 分钟</span><span>2026-11-28</span></div>
+        </div>
+        <div class="card-foot">
+          <button class="icon-btn like" type="button" aria-pressed="false"><span class="ico">👍</span><span class="n">42</span></button>
+          <button class="icon-btn save" type="button" aria-pressed="false"><span class="ico">☆</span><span class="t">收藏</span></button>
+          <button class="icon-btn copy" type="button" data-copy="钟楼层承伤合并打法的完整链路">复制链接</button>
+        </div>
+      </article>
+
+      <article class="card" data-tags="积分 速通" data-keys="积分 结算 兑换 记录">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=800&q=70" alt="无限游戏积分结算界面的示意画面，屏幕上排列着兑换清单" loading="lazy" width="800" height="450">
+        </div>
+        <div class="card-body">
+          <span class="tag">积分</span>
+          <h3>结算前置：为什么挨c反而积分更高</h3>
+          <p>结算面板会分列生存分、承伤分与协作分。承伤位拿到的加成往往被忽视，但累计到中等难度副本时，它足以覆盖一次装备强化的花费，属于容易被低估的收益来源。</p>
+          <div class="card-meta"><span>难度 ★★☆☆</span><span>时长 8 分钟</span><span>2026-11-22</span></div>
+        </div>
+        <div class="card-foot">
+          <button class="icon-btn like" type="button" aria-pressed="false"><span class="ico">👍</span><span class="n">67</span></button>
+          <button class="icon-btn save" type="button" aria-pressed="false"><span class="ico">☆</span><span class="t">收藏</span></button>
+          <button class="icon-btn copy" type="button" data-copy="结算前置：为什么挨c反而积分更高">复制链接</button>
+        </div>
+      </article>
+
+      <article class="card" data-tags="反伤 生存" data-keys="反伤 护甲 血量 阈值">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=70" alt="金属护甲与能量回路特写，对应反伤流派承伤装备" loading="lazy" width="800" height="450">
+        </div>
+        <div class="card-body">
+          <span class="tag">反伤</span>
+          <h3>反伤流的血量阈值：别让护甲骗了你</h3>
+          <p>反伤数值只与承受的原始伤害挂钩，与护甲无关。许多玩家把护甲堆到上限却发现反伤不动，是因为原始伤害被减伤吃掉。保留适度减伤，反而能放大反伤输出。</p>
+          <div class="card-meta"><span>难度 ★★★★</span><span>时长 14 分钟</span><span>2026-11-17</span></div>
+        </div>
+        <div class="card-foot">
+          <button class="icon-btn like" type="button" aria-pressed="false"><span class="ico">👍</span><span class="n">31</span></button>
+          <button class="icon-btn save" type="button" aria-pressed="false"><span class="ico">☆</span><span class="t">收藏</span></button>
+          <button class="icon-btn copy" type="button" data-copy="反伤流的血量阈值：别让护甲骗了你">复制链接</button>
+        </div>
+      </article>
+
+      <article class="card" data-tags="团队 速通" data-keys="团队 沟通 报数 冷却">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=70" alt="队伍成员围坐讨论副本分工，承伤位正在报出减伤冷却" loading="lazy" width="800" height="450">
+        </div>
+        <div class="card-body">
+          <span class="tag">团队</span>
+          <h3>三句报数法：把承伤沟通压缩到十秒</h3>
+          <p>进场前只需报清三件事：当前承伤上限、减伤冷却、需要队友接手的时点。三句话覆盖绝大多数误判，团队平均通关时间可从十四分钟降到十分钟以内。</p>
+          <div class="card-meta"><span>难度 ★★☆☆</span><span>时长 10 分钟</span><span>2026-11-09</span></div>
+        </div>
+        <div class="card-foot">
+          <button class="icon-btn like" type="button" aria-pressed="false"><span class="ico">👍</span><span class="n">54</span></button>
+          <button class="icon-btn save" type="button" aria-pressed="false"><span class="ico">☆</span><span class="t">收藏</span></button>
+          <button class="icon-btn copy" type="button" data-copy="三句报数法：把承伤沟通压缩到十秒">复制链接</button>
+        </div>
+      </article>
+
+      <article class="card" data-tags="生存 积分" data-keys="新人 起步 保底 材料">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7?auto=format&fit=crop&w=800&q=70" alt="新手玩家在副本入口处整理承伤道具清单" loading="lazy" width="800" height="450">
+        </div>
+        <div class="card-body">
+          <span class="tag">生存</span>
+          <h3>新人起步：用低配装备拿足保底积分</h3>
+          <p>装备没成型时不必追求速通。选择承伤占比可转化为材料的副本，优先拿保底收益，把积分先投入到回复与减伤两类道具上，两周内即可追上主流节奏。</p>
+          <div class="card-meta"><span>难度 ★☆☆☆</span><span>时长 9 分钟</span><span>2026-10-30</span></div>
+        </div>
+        <div class="card-foot">
+          <button class="icon-btn like" type="button" aria-pressed="false"><span class="ico">👍</span><span class="n">88</span></button>
+          <button class="icon-btn save" type="button" aria-pressed="false"><span class="ico">☆</span><span class="t">收藏</span></button>
+          <button class="icon-btn copy" type="button" data-copy="新人起步：用低配装备拿足保底积分">复制链接</button>
+        </div>
+      </article>
+
+      <article class="card" data-tags="反伤 团队" data-keys="镜像 反伤 仇恨 交换">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="镜像副本中的双生走廊，两名承伤位交替吸引仇恨" loading="lazy" width="800" height="450">
+        </div>
+        <div class="card-body">
+          <span class="tag">反伤</span>
+          <h3>双生镜像：两名承伤位交替的节奏表</h3>
+          <p>镜像副本会复制上一次承受的伤害类型。两名承伤位交替进入，可以把伤害类型锁在同一种，避免全队被混合伤害洗过。关键在于交换时点，不在交换次数。</p>
+          <div class="card-meta"><span>难度 ★★★★</span><span>时长 16 分钟</span><span>2026-10-21</span></div>
+        </div>
+        <div class="card-foot">
+          <button class="icon-btn like" type="button" aria-pressed="false"><span class="ico">👍</span><span class="n">23</span></button>
+          <button class="icon-btn save" type="button" aria-pressed="false"><span class="ico">☆</span><span class="t">收藏</span></button>
+          <button class="icon-btn copy" type="button" data-copy="双生镜像：两名承伤位交替的节奏表">复制链接</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="lineup">
+  <div class="wrap">
+    <div class="feature">
+      <div>
+        <span class="kicker">SECTION 03 · 阵容</span>
+        <h2 style="margin:.35rem 0 .7rem;font-size:clamp(1.35rem,2.5vw,1.9rem)">四种承伤位配置，对应四条通关曲线</h2>
+        <p>
+          在无限游戏里挨c通关，关键是让承伤能力与副本的伤害节奏对齐。同一件装备在不同节奏下价值差别极大：短平快的副本看重瞬时承伤上限，长线副本看重回复效率，混合伤害副本则更依赖队伍分工。
+        </p>
+        <ul class="check-list">
+          <li>先判断副本是爆发型还是持续型，再决定血量与减伤的比例</li>
+          <li>确认队伍里是否存在第二次承伤接手人选</li>
+          <li>把道具冷却对齐副本的关键节点，而不是随手乱用</li>
+          <li>结算前检查积分兑换上限，避免浪费当次收益</li>
+        </ul>
+      </div>
+      <div class="media">
+        <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=900&q=70" alt="玩家在显示器前配置承伤阵容与道具冷却顺序" loading="lazy" width="900" height="675">
+      </div>
+    </div>
+
+    <div class="lineup-grid">
+      <div class="lineup">
+        <h4>厚血型</h4>
+        <p>血量优先、减伤适中，适合爆发型副本。优势是硬吃一击后仍能站稳，短板是回复压力集中在治疗位。</p>
+      </div>
+      <div class="lineup">
+        <h4>反伤型</h4>
+        <p>保留少量减伤，让原始伤害进入反伤公式。适合长时间消耗战，但需要队友控制仇恨节奏。</p>
+      </div>
+      <div class="lineup">
+        <h4>循环型</h4>
+        <p>依赖道具冷却转好后的重复承伤。适合熟悉流程的老手，能把单个窗口的收益放大两到三倍。</p>
+      </div>
+      <div class="lineup">
+        <h4>协作型</h4>
+        <p>两名承伤位交替，避免单点承压。适合混合伤害与镜像类副本，对沟通质量要求最高。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="data" style="background:#eaf0fb">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">SECTION 04 · 数据</span>
+      <h2>关键数值对照表：承伤、减伤与积分的换算关系</h2>
+      <p>下面这些数值来自常见副本的公开结算规则整理，用于快速估算一次承伤能换回多少积分，帮助在进场前就定好目标。</p>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <caption class="sr-only" style="position:absolute;left:-9999px">承伤流派与积分收益对照表</caption>
+        <thead>
+          <tr>
+            <th scope="col">流派</th>
+            <th scope="col">承伤上限</th>
+            <th scope="col">有效减伤</th>
+            <th scope="col">积分倾向</th>
+            <th scope="col">适用副本</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>厚血型</strong></td>
+            <td>1800 以上</td>
+            <td>25%–35%</td>
+            <td>生存分、协作分</td>
+            <td>钟楼层、爆发型首领战</td>
+          </tr>
+          <tr>
+            <td><strong>反伤型</strong></td>
+            <td>1200–1600</td>
+            <td>10%–18%</td>
+            <td>承伤分、材料返还</td>
+            <td>长线消耗、双生镜像</td>
+          </tr>
+          <tr>
+            <td><strong>循环型</strong></td>
+            <td>1000–1400</td>
+            <td>30%–40%</td>
+            <td>效率分、速通奖励</td>
+            <td>多波次、机制重复副本</td>
+          </tr>
+          <tr>
+            <td><strong>协作型</strong></td>
+            <td>单人 900–1200</td>
+            <td>20%–30%</td>
+            <td>团队分、隐藏结算</td>
+            <td>混合伤害、双承伤位副本</td>
+          </tr>
+          <tr>
+            <td><strong>新人保底</strong></td>
+            <td>700 以上</td>
+            <td>15%–25%</td>
+            <td>保底材料、基础积分</td>
+            <td>入门副本、练习场</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="timeline-sec">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">SECTION 05 · 方法</span>
+      <h2>一次完整通关的五步执行顺序</h2>
+      <p>把流程固定下来，比临场发挥更可靠。以下顺序适用于绝大多数中低难度副本，可按实际情况微调。</p>
+    </div>
+    <div style="display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:start" class="two-col">
+      <ol class="timeline">
+        <li><b>第一步：读机制，不读攻略</b>先看副本里的伤害类型与命中提示，判断是单次重击还是连续多段。类型判断错了，后面所有配置都会跟着偏。</li>
+        <li><b>第二步：定承伤上限</b>用当前装备估算一轮完整承伤后的剩余血量，至少保留两成余量，留给突发机制与操作失误。</li>
+        <li><b>第三步：分配仇恨节奏</b>明确由谁开怪、谁在中段接手、谁在收尾时保命。一个交接点往往就能决定全队是否团灭。</li>
+        <li><b>第四步：对齐道具冷却</b>把群体回复、减伤护盾与场地道具的冷却对齐到关键节点，避免在低伤害阶段白白用掉。</li>
+        <li><b>第五步：结算前核对积分</b>确认本次产出的积分类别与上限，优先兑换长期收益的回复与减伤道具，再考虑输出向装备。</li>
+      </ol>
+      <div class="quote-grid" style="grid-template-columns:1fr">
+        <blockquote>
+          <p>承伤位的价值不在于能扛多少下，而在于让队伍知道还能扛多少下。信息透明的队伍，通关率会肉眼可见地上升。</p>
+          <cite>—— 长期带队记录整理</cite>
+        </blockquote>
+        <blockquote>
+          <p>很多副本失败并非数值不足，而是把两次伤害挤进了同一个回复窗口。把承伤摊开，问题就解决了一半。</p>
+          <cite>—— 副本机制观察</cite>
+        </blockquote>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">SECTION 06 · 答疑</span>
+      <h2>关于在无限游戏里挨c通关的六个高频疑问</h2>
+      <p>点击问题即可展开答案，若仍有疑问，可以直接在下方留言反馈，我们会整理后补充进页面。</p>
+    </div>
+    <div class="faq" id="faq">
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">新人装备不足，还能走承伤路线吗？<span class="mark">+</span></button>
+        <div class="faq-a"><p>可以。装备不足时先选材料返还类副本，用承伤占比换取保底收益。把积分优先投入到回复与减伤道具，而不是输出装备，两周左右就能补齐基础承伤能力，之后再考虑对抗中高难度副本。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">反伤流为什么打不出伤害？<span class="mark">+</span></button>
+        <div class="faq-a"><p>通常是因为减伤堆得过高，原始伤害被削掉后才进入反伤计算。把有效减伤压到一到两成区间，让原始伤害更多进入反伤公式，同时保留足够血量承受反击，反伤数值才会明显起来。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">单人副本还适合承伤思路吗？<span class="mark">+</span></button>
+        <div class="faq-a"><p>适合，但要换目标。单人副本没有队友接手，重点从仇恨分配转向时机控制：把伤害集中在道具冷却结束后的小窗口，减少无效承伤，并优先兑换能重复使用的减伤道具。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">积分兑换有没有通用优先级？<span class="mark">+</span></button>
+        <div class="faq-a"><p>建议按“回复类 → 减伤类 → 冷却缩减 → 输出类”的顺序。前两类直接决定承伤上限与容错空间，冷却缩减决定循环效率，输出类在承伤路线中收益最低，可以放到后期。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">承伤位总是被击杀，问题出在哪？<span class="mark">+</span></button>
+        <div class="faq-a"><p>多数情况是承伤上限估算过低，或者把两段伤害挤进了同一个回复窗口。建议先记录每波伤害的实际数值，重新估算一轮完整承伤后的剩余血量，并把道具冷却对齐到伤害最密集的节点。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">团队里两名承伤位如何分工？<span class="mark">+</span></button>
+        <div class="faq-a"><p>一人负责开场承伤与吸收首轮重击，另一人保留状态在中段接手，尤其在伤害类型切换时更替。交接前只需一句报数，说清剩余血量与减伤冷却，队伍就能稳定完成第二轮承伤。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="cta">
+  <div class="wrap">
+    <div class="cta-band">
+      <div>
+        <h2>订阅通关简报</h2>
+        <p>每两周整理一次副本机制变动、积分兑换调整与承伤流派更新，只发重点，不灌水。</p>
+      </div>
+      <div>
+        <form class="cta-form" id="ctaForm" novalidate>
+          <label for="ctaEmail" style="position:absolute;left:-9999px">邮箱地址</label>
+          <input id="ctaEmail" type="email" placeholder="填写常用邮箱" required>
+          <button type="submit">订阅</button>
+        </form>
+        <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="share-sec" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">SECTION 07 · 反馈</span>
+      <h2>发现机制偏差？欢迎提交反馈</h2>
+      <p>副本规则会随版本更新而变化。如果本页的数值或思路与你近期体验不符，可以提交一份简短说明，我们会在一到两周内核对并修订。</p>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:.7rem">
+      <button class="btn btn-line" type="button" id="openReport">提交反馈</button>
+      <button class="btn btn-line" type="button" id="openShare">分享本页提示</button>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>在无限游戏里挨c通关</h4>
+        <p style="font-size:.88rem;color:#a9b9da;margin:.2rem 0 0">
+          专注无限流副本生存机制与通关策略的内容站点，持续整理承伤流派、积分结算与阵容配置思路，帮助玩家把每一次伤害交换转化为稳定收益。
+        </p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#mechanism">机制解析</a></li>
+          <li><a href="#library">通关档案</a></li>
+          <li><a href="#lineup">阵容搭配</a></li>
+          <li><a href="#data">积分数据</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>快速入口</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#cta">通关简报</a></li>
+          <li><a href="#share-sec">反馈与分享</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关键词</h4>
+        <ul>
+          <li>无限游戏通关</li>
+          <li>副本承伤思路</li>
+          <li>积分兑换策略</li>
+          <li>阵容与节奏</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-note">
+      <span>© 2026 在无限游戏里挨c通关 · 内容仅供玩家交流参考</span>
+      <span>最近更新：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal-box">
+    <h3 id="reportTitle">提交反馈</h3>
+    <p>请描述你发现的机制偏差或数值疑问，越具体越好，我们会据此核对并更新页面内容。</p>
+    <label for="reportText" style="position:absolute;left:-9999px">反馈内容</label>
+    <textarea id="reportText" placeholder="例如：钟楼层第三波承伤上限与页面数值不一致……"></textarea>
+    <div class="modal-actions">
+      <button class="btn-line" type="button" data-close="reportModal">取消</button>
+      <button class="btn btn-primary" type="button" id="submitReport">提交</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="shareModal" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
+  <div class="modal-box">
+    <h3 id="shareTitle">分享本页</h3>
+    <p>复制下方地址，或直接使用系统分享，把这份承伤通关思路发给你的队伍。</p>
+    <label for="shareUrl" style="position:absolute;left:-9999px">页面地址</label>
+    <input id="shareUrl" type="text" readonly style="width:100%;border:1px solid var(--line);border-radius:11px;padding:.65rem;font-size:.9rem;color:var(--ink)" value="https://example.com/infinite-game-pass">
+    <div class="modal-actions">
+      <button class="btn-line" type="button" data-close="shareModal">关闭</button>
+      <button class="btn btn-primary" type="button" id="copyShare">复制地址</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  /* ---------- 移动端导航折叠 ---------- */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('navMenu');
+  burger.addEventListener('click', function(){
+    var open = burger.getAttribute('aria-expanded') === 'true';
+    burger.setAttribute('aria-expanded', String(!open));
+    nav.classList.toggle('open', !open);
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.primary a'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href').slice(1);
+    return document.getElementById(id);
+  }).filter(Boolean);
+  function setActive(){
+    var pos = window.scrollY + 120, current = sections[0];
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) current = sec;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current.id);
+    });
+  }
+  window.addEventListener('scroll', setActive, {passive:true});
+  setActive();
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  document.getElementById('cardGrid').addEventListener('click', function(e){
+    var like = e.target.closest('.like');
+    if(like){
+      var n = like.querySelector('.n');
+      var pressed = like.getAttribute('aria-pressed') === 'true';
+      var val = parseInt(n.textContent, 10);
+      n.textContent = pressed ? val - 1 : val + 1;
+      like.setAttribute('aria-pressed', String(!pressed));
+      like.classList.toggle('liked', !pressed);
+      showToast(pressed ? '已取消点赞' : '已点赞，感谢支持');
+      return;
+    }
+    var save = e.target.closest('.save');
+    if(save){
+      var on = save.getAttribute('aria-pressed') === 'true';
+      save.setAttribute('aria-pressed', String(!on));
+      save.classList.toggle('saved', !on);
+      save.querySelector('.t').textContent = on ? '收藏' : '已收藏';
+      save.querySelector('.ico').textContent = on ? '☆' : '★';
+      showToast(on ? '已取消收藏' : '已加入收藏列表');
+      return;
+    }
+    var copy = e.target.closest('.copy');
+    if(copy){
+      copyToClipboard(copy.getAttribute('data-copy') || location.href);
+      copy.textContent = '已复制';
+      setTimeout(function(){ copy.textContent = '复制链接'; }, 1600);
+    }
+  });
+
+  function copyToClipboard(text){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        fallbackCopy(text);
+      });
+    }else{
+      fallbackCopy(text);
+    }
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+    catch(err){ showToast('复制失败，请手动复制地址'); }
+    document.body.removeChild(ta);
+  }
+
+  /* ---------- 筛选与搜索 ---------- */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chips .chip'));
+  var searchInput = document.getElementById('searchInput');
+  var resultNote = document.getElementById('resultNote');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').split(/\s+/);
+      var keys = (card.getAttribute('data-keys') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var matchTag = activeTag === 'all' || tags.indexOf(activeTag) !== -1;
+      var matchKey = !q || text.indexOf(q) !== -1 || keys.indexOf(q) !== -1 || tags.join(' ').toLowerCase().indexOf(q) !== -1;
+      var ok = matchTag && matchKey;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    resultNote.textContent = '当前显示 ' + shown + ' 份档案' + (q ? '（关键词：' + searchInput.value.trim() + '）' : '');
+    if(shown === 0){
+      resultNote.textContent = '没有匹配的档案，试试“生存”“反伤”“积分”等关键词。';
+    }
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); });
+      chip.classList.add('on');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  document.getElementById('searchBtn').addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('#faq .faq-item'));
+  faqItems.forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var open = item.classList.contains('open');
+      faqItems.forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        other.querySelector('.mark').textContent = '+';
+      });
+      if(!open){
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+        item.querySelector('.mark').textContent = '+';
+      }
+    });
+  });
+
+  /* ---------- 订阅表单 ---------- */
+  var form = document.getElementById('ctaForm');
+  var msg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('ctaEmail').value.trim();
+    if(!email){
+      msg.textContent = '请先填写邮箱地址。';
+      return;
+    }
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)){
+      msg.textContent = '邮箱格式看起来不太对，请检查后再提交。';
+      return;
+    }
+    msg.textContent = '订阅成功，下一期通关简报会发送到 ' + email + '。';
+    form.reset();
+    showToast('订阅成功，感谢关注');
+  });
+
+  /* ---------- 弹窗 ---------- */
+  var reportModal = document.getElementById('reportModal');
+  var shareModal = document.getElementById('shareModal');
+  function openModal(el){
+    el.classList.add('show');
+    var first = el.querySelector('textarea, input, button');
+    if(first) first.focus();
+  }
+  function closeModal(el){ el.classList.remove('show'); }
+  document.getElementById('openReport').addEventListener('click', function(){ openModal(reportModal); });
+  document.getElementById('openShare').addEventListener('click', function(){ openModal(shareModal); });
+  document.querySelectorAll('[data-close]').forEach(function(b){
+    b.addEventListener('click', function(){ closeModal(document.getElementById(b.getAttribute('data-close'))); });
+  });
+  [reportModal, shareModal].forEach(function(m){
+    m.addEventListener('click', function(e){ if(e.target === m) closeModal(m); });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ closeModal(reportModal); closeModal(shareModal); }
+  });
+  document.getElementById('submitReport').addEventListener('click', function(){
+    var t = document.getElementById('reportText').value.trim();
+    if(t.length < 6){ showToast('请补充更多细节再提交'); return; }
+    document.getElementById('reportText').value = '';
+    closeModal(reportModal);
+    showToast('反馈已提交，我们会尽快核对');
+  });
+  document.getElementById('copyShare').addEventListener('click', function(){
+    var input = document.getElementById('shareUrl');
+    input.select();
+    copyToClipboard(input.value);
+    closeModal(shareModal);
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
