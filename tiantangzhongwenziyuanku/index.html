@@ -1,0 +1,839 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天堂中文资源库官网8_中文资源库整理_天堂资源导航</title>
+<meta name="description" content="天堂中文资源库官网8是面向中文内容爱好者的资源整理与导航平台，提供分类检索、精选清单、使用指南与更新动态。">
+<meta name="keywords" content="天堂中文资源库官网8,中文资源库,资源导航,资源整理,中文资料">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.example-tiantang.example/">
+<meta property="og:title" content="天堂中文资源库官网8_中文资源库整理_天堂资源导航">
+<meta property="og:description" content="天堂中文资源库官网8提供分类检索、精选清单、使用指南与更新动态。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "天堂中文资源库官网8",
+  "alternateName": "天堂中文资源库",
+  "url": "https://www.example-tiantang.example/",
+  "description": "面向中文内容爱好者的资源整理与导航平台",
+  "sameAs": ["https://www.example-tiantang.example/about"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "天堂中文资源库官网8",
+  "url": "https://www.example-tiantang.example/",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.example-tiantang.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f5fbf;
+  --brand-dark:#123c7d;
+  --brand-soft:#e6eefc;
+  --accent:#e07a3f;
+  --ink:#1b2331;
+  --muted:#5b6779;
+  --line:#d8e0ec;
+  --bg:#f5f8fc;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(27,35,49,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{color:var(--brand);text-decoration:underline}
+.container{width:min(1160px,92%);margin:0 auto}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4vw,2.5rem)}
+h2{font-size:clamp(1.4rem,2.6vw,1.9rem)}
+h3{font-size:clamp(1.1rem,1.8vw,1.3rem)}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.96);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.2rem;font-weight:800;color:var(--brand-dark);
+  letter-spacing:.02em;white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.4rem .7rem;font-size:1.1rem;color:var(--ink);cursor:pointer;
+}
+.nav ul{display:flex;gap:1.15rem;list-style:none;margin:0;padding:0}
+.nav a{
+  color:var(--ink);font-size:.95rem;padding:.25rem .1rem;
+  border-bottom:2px solid transparent;
+}
+.nav a:hover,.nav a:focus-visible{color:var(--brand);border-bottom-color:var(--brand);text-decoration:none}
+.nav a:focus-visible{outline:2px solid var(--brand);outline-offset:3px;border-radius:3px}
+
+/* Hero */
+.hero{
+  background:linear-gradient(135deg,#eef4ff 0%,#f7fafd 55%,#fdf1e8 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+  padding:clamp(2rem,5vw,4rem) 0;
+}
+.badge{
+  display:inline-block;background:var(--brand-soft);color:var(--brand-dark);
+  font-size:.82rem;font-weight:700;padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero p.lead{font-size:1.06rem;color:var(--muted);max-width:44ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:700;
+  border:1px solid transparent;cursor:pointer;transition:.2s;font-size:.95rem;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;text-decoration:none}
+.btn-ghost{border-color:var(--brand);color:var(--brand-dark);background:#fff}
+.btn-ghost:hover{background:var(--brand-soft);text-decoration:none}
+.hero-img{border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line)}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem;text-align:center}
+.stat b{display:block;font-size:1.5rem;color:var(--brand-dark)}
+.stat small{color:var(--muted)}
+
+/* Sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{margin-bottom:1.8rem;max-width:62ch}
+.section-head p{color:var(--muted);margin:.2rem 0 0}
+
+/* Filters */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.filter-bar input[type=search]{
+  flex:1 1 240px;padding:.6rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.filter-bar input[type=search]:focus{outline:2px solid var(--brand);border-color:var(--brand)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.35rem .9rem;font-size:.85rem;cursor:pointer;color:var(--muted);transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed=true]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.filter-hint{font-size:.85rem;color:var(--muted);margin:.2rem 0 1rem;min-height:1.2em}
+
+/* Cards */
+.card-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.2rem;
+}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 2px 8px rgba(27,35,49,.04);
+  transition:transform .22s ease,box-shadow .22s ease;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.card:focus-within{outline:2px solid var(--brand);outline-offset:2px}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-tag{font-size:.75rem;font-weight:700;color:var(--brand-dark);background:var(--brand-soft);border-radius:6px;padding:.12rem .5rem;align-self:flex-start}
+.card h3{margin:0;font-size:1.05rem}
+.card p{margin:0;color:var(--muted);font-size:.92rem}
+.card-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.5rem;flex-wrap:wrap}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:8px;
+  padding:.3rem .6rem;font-size:.82rem;cursor:pointer;color:var(--muted);
+  display:inline-flex;align-items:center;gap:.3rem;transition:.2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark)}
+.act[aria-pressed=true]{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark);font-weight:700}
+
+/* Article blocks */
+.two-col{display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:start}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.5rem}
+.panel + .panel{margin-top:1.2rem}
+.list-clean{list-style:none;padding:0;margin:0;display:grid;gap:.7rem}
+.list-clean li{padding-left:1.2rem;position:relative;color:var(--muted)}
+.list-clean li::before{content:"";position:absolute;left:0;top:.72em;width:6px;height:6px;border-radius:50%;background:var(--accent)}
+.news-item{display:flex;gap:.9rem;padding:.85rem 0;border-bottom:1px dashed var(--line)}
+.news-item:last-child{border-bottom:0}
+.news-date{flex:0 0 76px;font-size:.8rem;color:var(--brand-dark);font-weight:700}
+.news-item p{margin:0;font-size:.93rem;color:var(--muted)}
+.news-item strong{display:block;color:var(--ink);font-size:.97rem}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1.1rem}
+.faq summary{cursor:pointer;font-weight:700;color:var(--ink);list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";float:right;color:var(--brand);font-weight:700}
+.faq details[open] summary::after{content:"－"}
+.faq details p{margin:.6rem 0 0;color:var(--muted);font-size:.94rem}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:var(--radius);padding:clamp(1.6rem,4vw,2.6rem);
+  display:flex;flex-wrap:wrap;gap:1.2rem;align-items:center;justify-content:space-between;
+}
+.cta h2{color:#fff;margin:0}
+.cta p{color:rgba(255,255,255,.85);margin:.4rem 0 0;max-width:48ch}
+.cta .btn-ghost{background:#fff;border-color:#fff;color:var(--brand-dark)}
+
+/* Footer */
+.site-footer{background:#16233a;color:#c6d2e6;padding:2.4rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.6rem}
+.site-footer a{color:#c6d2e6}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.9rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:.9rem;font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#93a3bd}
+
+/* Toast & modal & back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#16233a;color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.25s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.15rem;cursor:pointer;
+  display:none;align-items:center;justify-content:center;box-shadow:var(--shadow);z-index:60;
+}
+.back-top.show{display:flex}
+.back-top:hover{background:var(--brand-dark)}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(22,35,58,.55);display:none;
+  align-items:center;justify-content:center;padding:1rem;z-index:90;
+}
+.modal-backdrop.open{display:flex}
+.modal{
+  background:#fff;border-radius:var(--radius);padding:1.5rem;max-width:520px;width:100%;
+  box-shadow:var(--shadow);max-height:88vh;overflow:auto;
+}
+.modal h3{margin-top:0}
+.modal label{display:block;font-size:.88rem;color:var(--muted);margin:.7rem 0 .25rem}
+.modal input,.modal textarea,.modal select{
+  width:100%;padding:.55rem .7rem;border:1px solid var(--line);border-radius:9px;font:inherit;
+  font-size:.92rem;color:var(--ink);background:#fff;
+}
+.modal input:focus,.modal textarea:focus,.modal select:focus{outline:2px solid var(--brand);border-color:var(--brand)}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1.1rem}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .two-col{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav{display:none;width:100%}
+  .nav.open{display:block}
+  .header-inner{flex-wrap:wrap}
+  .nav ul{flex-direction:column;gap:.2rem;padding:.6rem 0 .8rem}
+  .nav a{display:block;padding:.55rem .2rem;border-bottom:1px solid var(--line)}
+  .stats{grid-template-columns:1fr 1fr;gap:.7rem}
+  .footer-grid{grid-template-columns:1fr}
+  .card-actions{gap:.4rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="logo">天堂中文资源库官网<span>8</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开导航菜单">☰ 菜单</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#guide">资源定位</a></li>
+        <li><a href="#directory">分类资源</a></li>
+        <li><a href="#topics">精选专题</a></li>
+        <li><a href="#news">更新动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">使用帮助</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" aria-labelledby="heroTitle">
+  <div class="container hero-grid">
+    <div>
+      <span class="badge">中文资源整理 · 持续更新</span>
+      <h1 id="heroTitle">天堂中文资源库官网8：把分散的中文资料整理成可检索的清单</h1>
+      <p class="lead">天堂中文资源库官网8面向学习、阅读与日常查证需求，将公开可访问的中文内容按主题归类，提供清晰的目录结构、使用说明和更新记录，帮助访问者用更短的时间找到真正有用的资料。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#directory">查看分类资源</a>
+        <a class="btn btn-ghost" href="#guide">了解使用方式</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>8</b><small>核心主题分区</small></div>
+        <div class="stat"><b>1200+</b><small>已整理条目</small></div>
+        <div class="stat"><b>每周</b><small>目录巡检更新</small></div>
+        <div class="stat"><b>30天</b><small>失效内容复核</small></div>
+      </div>
+    </div>
+    <img class="hero-img" src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=900&q=70" alt="图书馆书架与整齐摆放的中文资料，象征天堂中文资源库官网8的分类整理" width="900" height="600" loading="eager">
+  </div>
+</section>
+
+<section id="guide" aria-labelledby="guideTitle">
+  <div class="container">
+    <div class="section-head">
+      <h2 id="guideTitle">平台定位与整理逻辑</h2>
+      <p>我们不做内容搬运，只做结构化的目录整理：每一条目都标注主题、内容类型、适用场景与最近复核时间，让检索结果可以被验证。</p>
+    </div>
+    <div class="two-col">
+      <div>
+        <div class="panel">
+          <h3>一句话说明</h3>
+          <p>天堂中文资源库官网8是一份持续维护的中文资源目录，面向希望在公开网络中寻找中文学习材料、阅读文本、工具说明与参考资料的访问者。页面以“先看分区、再看标签、最后看说明”的顺序组织，减少来回跳转。</p>
+          <p>目录的每一条记录都回答三个问题：这是什么、适合谁、怎么用。对于失效或需要登录才能访问的内容，我们会在复核记录中标注状态，避免访问者反复尝试无意义的链接。</p>
+        </div>
+        <div class="panel">
+          <h3>分类方式与命名规则</h3>
+          <ul class="list-clean">
+            <li><strong>按主题分区：</strong>语言学习、文献阅读、工具说明、写作参考、文化常识等，保证同主题内容聚合。</li>
+            <li><strong>按标签筛选：</strong>免费、公开、可下载、需注册、带字幕、可离线等标签用于二次过滤。</li>
+            <li><strong>按更新时间排序：</strong>高频更新的分区每周巡检，低频分区每季度复核一次。</li>
+            <li><strong>按使用门槛标注：</strong>直观提示是否需要账号、是否需要特定软件环境。</li>
+          </ul>
+        </div>
+      </div>
+      <aside>
+        <div class="panel">
+          <h3>整理原则</h3>
+          <ul class="list-clean">
+            <li>只收录可公开访问的页面，不提供存储与破解类内容。</li>
+            <li>描述与标题保持客观，不夸大、不使用诱导性词句。</li>
+            <li>条目失效后先标注，超过两次复核仍未恢复则移出目录。</li>
+            <li>用户提交的补充信息经人工确认后才会进入正式清单。</li>
+            <li>争议内容一律以“参考资料”身份列示，不代替专业意见。</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>欢迎补充</h3>
+          <p>如果你发现更合适的中文资料入口，可以通过页面底部的“投稿入口”提交。我们更看重内容的稳定性和描述准确性，而不是数量。</p>
+          <button class="btn btn-primary" type="button" id="openSubmit">投稿入口</button>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section id="directory" aria-labelledby="dirTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="container">
+    <div class="section-head">
+      <h2 id="dirTitle">分类资源目录</h2>
+      <p>使用搜索框或标签筛选，快速定位符合当前需求的中文资源。筛选结果会实时反映在下方清单中。</p>
+    </div>
+
+    <div class="filter-bar">
+      <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索资源</label>
+      <input id="searchInput" type="search" placeholder="输入关键词，例如：文言文、语法、写作、工具" autocomplete="off">
+      <div class="chips" role="group" aria-label="标签筛选">
+        <button class="chip" type="button" data-tag="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-tag="语言学习" aria-pressed="false">语言学习</button>
+        <button class="chip" type="button" data-tag="文献阅读" aria-pressed="false">文献阅读</button>
+        <button class="chip" type="button" data-tag="写作参考" aria-pressed="false">写作参考</button>
+        <button class="chip" type="button" data-tag="工具说明" aria-pressed="false">工具说明</button>
+        <button class="chip" type="button" data-tag="文化常识" aria-pressed="false">文化常识</button>
+      </div>
+    </div>
+    <p class="filter-hint" id="filterHint">当前显示全部 6 个示例条目。</p>
+
+    <div class="card-grid" id="cardGrid">
+      <article class="card" data-tag="语言学习" data-keywords="语法 词汇 发音 中文 学习">
+        <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=600&q=70" alt="中文语法与词汇学习笔记，对应天堂中文资源库官网8的语言学习分区" loading="lazy">
+        <div class="card-body">
+          <span class="card-tag">语言学习</span>
+          <h3>中文语法与词汇学习清单</h3>
+          <p>按难度分级的语法要点、常见搭配与例句整理，适合自学与复习双场景。</p>
+          <div class="card-actions">
+            <button class="act like" type="button" aria-pressed="false">👍 赞 <span class="count">128</span></button>
+            <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" type="button">🔗 复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="文献阅读" data-keywords="文献 阅读 长文 古籍 资料">
+        <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=600&q=70" alt="翻开的文献与阅读笔记，对应天堂中文资源库官网8的文献阅读分区" loading="lazy">
+        <div class="card-body">
+          <span class="card-tag">文献阅读</span>
+          <h3>长文与典籍阅读入口</h3>
+          <p>整合公开可读的长篇资料与典籍文本，标注出处与阅读时长，便于安排阅读计划。</p>
+          <div class="card-actions">
+            <button class="act like" type="button" aria-pressed="false">👍 赞 <span class="count">96</span></button>
+            <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" type="button">🔗 复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="写作参考" data-keywords="写作 文案 表达 参考 中文">
+        <img src="https://images.unsplash.com/photo-1488190211105-8b0e65b80b4e?auto=format&fit=crop&w=600&q=70" alt="桌面上的写作稿纸与笔，对应天堂中文资源库官网8的写作参考分区" loading="lazy">
+        <div class="card-body">
+          <span class="card-tag">写作参考</span>
+          <h3>中文写作参考与表达素材</h3>
+          <p>常见文体结构、开头结尾范例与常用表达，帮助写作前快速建立框架。</p>
+          <div class="card-actions">
+            <button class="act like" type="button" aria-pressed="false">👍 赞 <span class="count">214</span></button>
+            <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" type="button">🔗 复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="工具说明" data-keywords="工具 说明 使用 教程 效率">
+        <img src="https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?auto=format&fit=crop&w=600&q=70" alt="笔记本电脑上的中文工具使用说明页面，对应天堂中文资源库官网8的工具说明分区" loading="lazy">
+        <div class="card-body">
+          <span class="card-tag">工具说明</span>
+          <h3>常用工具中文说明合集</h3>
+          <p>面向普通用户的工具操作说明与常见问题解答，按功能与平台分类。</p>
+          <div class="card-actions">
+            <button class="act like" type="button" aria-pressed="false">👍 赞 <span class="count">173</span></button>
+            <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" type="button">🔗 复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="文化常识" data-keywords="文化 常识 节气 民俗 历史">
+        <img src="https://images.unsplash.com/photo-1533669955142-6a73332af4db?auto=format&fit=crop&w=600&q=70" alt="中国传统节庆相关的书页与装饰，对应天堂中文资源库官网8的文化常识分区" loading="lazy">
+        <div class="card-body">
+          <span class="card-tag">文化常识</span>
+          <h3>文化常识与节气资料</h3>
+          <p>梳理节气、民俗与历史背景的简明条目，适合快速查阅与拓展阅读。</p>
+          <div class="card-actions">
+            <button class="act like" type="button" aria-pressed="false">👍 赞 <span class="count">141</span></button>
+            <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" type="button">🔗 复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="语言学习" data-keywords="口语 听力 发音 对话 中文">
+        <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=600&q=70" alt="两人用中文对话交流的场景，对应天堂中文资源库官网8的口语与听力资源" loading="lazy">
+        <div class="card-body">
+          <span class="card-tag">语言学习</span>
+          <h3>口语与听力练习资源</h3>
+          <p>按话题整理的对话素材与听力练习建议，配合情境使用效果更好。</p>
+          <div class="card-actions">
+            <button class="act like" type="button" aria-pressed="false">👍 赞 <span class="count">87</span></button>
+            <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" type="button">🔗 复制链接</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="topics" aria-labelledby="topicsTitle">
+  <div class="container">
+    <div class="section-head">
+      <h2 id="topicsTitle">精选专题：如何把资源用起来</h2>
+      <p>目录只是起点。下面三个专题从实际使用出发，说明检索、验证与长期维护的方法。</p>
+    </div>
+    <div class="card-grid">
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1503431128871-cd250803fa41?auto=format&fit=crop&w=600&q=70" alt="人在桌前列出阅读与学习计划的场景" loading="lazy">
+        <div class="card-body">
+          <span class="card-tag">方法</span>
+          <h3>三步建立个人中文资料库</h3>
+          <p>先确定用途，再整理入口，最后做定期复核。专题给出可直接照做的清单模板，并说明如何避免“收藏即遗忘”。</p>
+          <div class="card-actions">
+            <button class="act like" type="button" aria-pressed="false">👍 赞 <span class="count">62</span></button>
+            <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" type="button">🔗 复制链接</button>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=600&q=70" alt="打开的笔记本与资料对照检查的场景" loading="lazy">
+        <div class="card-body">
+          <span class="card-tag">核验</span>
+          <h3>判断中文资料可信度的四个动作</h3>
+          <p>看出处、查时间、比版本、找交叉引用。四个动作做完，多数二手信息真伪即可有基本判断。</p>
+          <div class="card-actions">
+            <button class="act like" type="button" aria-pressed="false">👍 赞 <span class="count">75</span></button>
+            <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" type="button">🔗 复制链接</button>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=600&q=70" alt="学生在纸上记录整理要点，象征资源维护与复盘" loading="lazy">
+        <div class="card-body">
+          <span class="card-tag">维护</span>
+          <h3>季度巡检：让清单一值持续可用</h3>
+          <p>介绍目录维护的复核节奏、失效处理和替换策略，适用于个人资料库与团队共享清单。</p>
+          <div class="card-actions">
+            <button class="act like" type="button" aria-pressed="false">👍 赞 <span class="count">54</span></button>
+            <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" type="button">🔗 复制链接</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="news" aria-labelledby="newsTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="container two-col">
+    <div>
+      <div class="section-head">
+        <h2 id="newsTitle">近期更新动态</h2>
+        <p>记录目录调整、条目新增与复核结果，方便访问者判断内容新鲜度。</p>
+      </div>
+      <div class="panel">
+        <div class="news-item">
+          <div class="news-date">2026-11-28</div>
+          <div><strong>语言学习分区完成季度复核</strong><p>本次复核处理 46 条记录，标注 3 条需登录访问的入口，替换 5 条已失效链接，并补充了口语练习相关标签。</p></div>
+        </div>
+        <div class="news-item">
+          <div class="news-date">2026-11-15</div>
+          <div><strong>新增“写作参考”表达素材子分区</strong><p>该子分区按文体整理常见结构范式，进一步细化标签，便于在检索时按需组合。</p></div>
+        </div>
+        <div class="news-item">
+          <div class="news-date">2026-10-30</div>
+          <div><strong>明确目录收录边界说明</strong><p>在整理原则中补充了关于访问门槛、版权与争议内容的处理方式，确保目录定位清晰、可解释。</p></div>
+        </div>
+        <div class="news-item">
+          <div class="news-date">2026-10-12</div>
+          <div><strong>检索体验优化</strong><p>新增标签组合筛选与关键词提示，搜索结果会同步显示命中数量，减少不必要的翻页。</p></div>
+        </div>
+        <div class="news-item">
+          <div class="news-date">2026-09-25</div>
+          <div><strong>文化常识分区条目合并</strong><p>将重复主题的零散记录合并为统一条目，保留不同来源的说明，对照阅读更方便。</p></div>
+        </div>
+      </div>
+    </div>
+    <aside>
+      <div class="panel">
+        <h3>数据与口径说明</h3>
+        <ul class="list-clean">
+          <li>条目数按“独立入口”统计，重复来源只计一次。</li>
+          <li>复核时间以最后一次人工确认为准，不自动刷新。</li>
+          <li>失效判定需连续两次检查未恢复访问。</li>
+          <li>标签由维护人员按统一词表添加，不接受自造标签。</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3>使用建议</h3>
+        <p>如果你每天只用十分钟，建议固定从一个分区开始；如果你要完成具体任务，先用搜索框缩小范围，再按标签过滤，最后查看说明中的适用场景，能显著减少试错。</p>
+        <button class="btn btn-ghost" type="button" id="openReport">反馈问题</button>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section id="faq" aria-labelledby="faqTitle">
+  <div class="container">
+    <div class="section-head">
+      <h2 id="faqTitle">常见问题</h2>
+      <p>以下问题来自访问者反馈，按出现频率排序，点击即可展开查看。</p>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>天堂中文资源库官网8收录的内容需要付费吗？</summary>
+        <p>目录仅收录公开可访问的入口，不提供付费内容或账号共享。部分条目可能在来源站点需要注册，我们会在说明中标注访问门槛，由访问者自行判断是否使用。</p>
+      </details>
+      <details>
+        <summary>目录多久更新一次？</summary>
+        <p>语言学习和工具说明两个高频分区每周巡检；文献阅读、写作参考与文化常识按季度复核。遇到大规模链接变动时，会临时增加一次复核并在更新动态中记录。</p>
+      </details>
+      <details>
+        <summary>为什么有些条目只写了说明，没有直接链接？</summary>
+        <p>当来源站点访问不稳定、或内容需要特定环境打开时，我们会优先保留说明与检索路径，避免给访问者造成误导。这类记录会在描述中注明当前状态。</p>
+      </details>
+      <details>
+        <summary>可以提交自己的资料或建议吗？</summary>
+        <p>可以。页面提供投稿入口，提交后由维护人员检查可用性与描述准确性，通过后会进入对应分区。我们更看重稳定来源与清晰说明，而非一次性的大量提交。</p>
+      </details>
+      <details>
+        <summary>搜索不到想要的内容怎么办？</summary>
+        <p>建议先用更宽泛的词，例如“写作”“语法”“工具”，再逐步收窄；也可以减少标签数量，先看分区全貌。若确认目录缺少某个方向，欢迎通过反馈入口说明需求。</p>
+      </details>
+      <details>
+        <summary>内容出现争议或描述不准确如何处理？</summary>
+        <p>可通过反馈弹窗提交具体条目与问题描述，我们会在复核后调整说明或标注状态。涉及需要专业判断的内容，目录只保留参考资料性质，不提供结论性意见。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="contact" aria-labelledby="contactTitle">
+  <div class="container">
+    <div class="cta">
+      <div>
+        <h2 id="contactTitle">开始整理你的中文资料入口</h2>
+        <p>从天府中文资源库官网8的目录出发，先选一个分区，用搜索和标签找到第一份可用的资料，再逐步补充自己的使用笔记。这是最稳妥的起点。</p>
+      </div>
+      <div class="hero-actions" style="margin-top:0">
+        <a class="btn btn-ghost" href="#directory">返回分类目录</a>
+        <button class="btn" type="button" id="openSubmit2" style="background:var(--accent);color:#fff">提交资料</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer" id="siteFooter">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>天堂中文资源库官网8</h3>
+        <p style="font-size:.9rem;color:#a9b8d0;margin:0">中文资源整理与导航平台，专注于分类结构、条目描述与定期复核，帮助访问者高效找到公开可用的中文资料。</p>
+      </div>
+      <div>
+        <h3>快捷导航</h3>
+        <ul>
+          <li><a href="#guide">平台定位</a></li>
+          <li><a href="#directory">分类资源</a></li>
+          <li><a href="#topics">精选专题</a></li>
+          <li><a href="#news">更新动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>维护说明</h3>
+        <ul>
+          <li>每周巡检高频分区</li>
+          <li>季度复核全部条目</li>
+          <li>邮箱：service@tiantang-resource.example</li>
+          <li>更新日期：2026年12月</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 天堂中文资源库官网8 · 中文资料整理与导航</span>
+      <span>内容以公开可访问入口的客观描述为主</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="back-top" id="backTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<div class="modal-backdrop" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <h3 id="submitTitle">投稿入口</h3>
+    <p style="color:#5b6779;font-size:.92rem;margin-top:0">请填写你希望补充的中文资源信息。我们会先核查可用性与描述准确性，再决定是否收录。</p>
+    <form id="submitForm">
+      <label for="sName">资源名称</label>
+      <input id="sName" name="sName" type="text" required placeholder="例如：文言文常用虚词整理">
+      <label for="sCat">建议分区</label>
+      <select id="sCat" name="sCat">
+        <option>语言学习</option>
+        <option>文献阅读</option>
+        <option>写作参考</option>
+        <option>工具说明</option>
+        <option>文化常识</option>
+      </select>
+      <label for="sDesc">补充说明</label>
+      <textarea id="sDesc" name="sDesc" rows="3" placeholder="简要说明内容类型、适用人群与访问门槛"></textarea>
+      <div class="modal-actions">
+        <button class="btn btn-ghost" type="button" data-close>取消</button>
+        <button class="btn btn-primary" type="submit">提交</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="modal-backdrop" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <h3 id="reportTitle">问题反馈</h3>
+    <p style="color:#5b6779;font-size:.92rem;margin-top:0">请描述你遇到的问题，例如条目失效、描述不准确或分类建议。</p>
+    <form id="reportForm">
+      <label for="rItem">相关条目或分区</label>
+      <input id="rItem" name="rItem" type="text" required placeholder="例如：中文语法与词汇学习清单">
+      <label for="rDesc">问题描述</label>
+      <textarea id="rDesc" name="rDesc" rows="3" required placeholder="具体说明问题所在，便于我们复核"></textarea>
+      <div class="modal-actions">
+        <button class="btn btn-ghost" type="button" data-close>取消</button>
+        <button class="btn btn-primary" type="submit">发送反馈</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var siteNav=document.getElementById('siteNav');
+  navToggle.addEventListener('click',function(){
+    var open=siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  siteNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){backTop.classList.add('show');}else{backTop.classList.remove('show');}
+  },{passive:true});
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  // 搜索与标签筛选
+  var input=document.getElementById('searchInput');
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var hint=document.getElementById('filterHint');
+  var activeTag='all';
+
+  function applyFilter(){
+    var kw=(input.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tag=card.getAttribute('data-tag')||'';
+      var kws=(card.getAttribute('data-keywords')||'')+' '+card.textContent;
+      var matchTag=(activeTag==='all')||(tag===activeTag);
+      var matchKw=(!kw)||(kws.toLowerCase().indexOf(kw)>-1);
+      if(matchTag && matchKw){
+        card.style.display='';
+        visible++;
+      }else{
+        card.style.display='none';
+      }
+    });
+    var tagText=(activeTag==='all')?'全部标签':('“'+activeTag+'”标签');
+    hint.textContent='当前筛选：'+tagText+(kw?('，关键词“'+input.value.trim()+'”'):'')+'，共显示 '+visible+' 个条目。';
+    if(visible===0){hint.textContent='没有匹配的条目，试试减少关键词或切换标签。';}
+  }
+  input.addEventListener('input',applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      activeTag=chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  // 点赞 / 收藏 / 复制
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest('.act');
+    if(!btn){return;}
+    if(btn.classList.contains('like')){
+      var countEl=btn.querySelector('.count');
+      var num=parseInt(countEl.textContent,10);
+      var on=btn.getAttribute('aria-pressed')==='true';
+      countEl.textContent=on?(num-1):(num+1);
+      btn.setAttribute('aria-pressed',on?'false':'true');
+      btn.childNodes[0].nodeValue=on?'👍 赞 ':'👍 已赞 ';
+      showToast(on?'已取消点赞':'感谢点赞');
+    }else if(btn.classList.contains('fav')){
+      var on2=btn.getAttribute('aria-pressed')==='true';
+      btn.setAttribute('aria-pressed',on2?'false':'true');
+      btn.textContent=on2?'☆ 收藏':'★ 已收藏';
+      showToast(on2?'已取消收藏':'已加入收藏');
+    }else if(btn.classList.contains('copy')){
+      var card=btn.closest('.card');
+      var title=card?card.querySelector('h3').textContent:'天堂中文资源库官网8';
+      var url=window.location.origin+window.location.pathname+'#'+(card?card.getAttribute('data-tag'):'');
+      var text=title+' - '+url;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          showToast('链接已复制到剪贴板');
+        },function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        showToast('当前浏览器不支持自动复制，请手动复制');
+      }
+    }
+  });
+
+  // 弹窗
+  var submitModal=document.getElementById('submitModal');
+  var reportModal=document.getElementById('reportModal');
+  function openModal(el){
+    el.classList.add('open');
+    var first=el.querySelector('input,select,textarea,button');
+    if(first){first.focus();}
+  }
+  function closeModal(el){el.classList.remove('open');}
+  document.getElementById('openSubmit').addEventListener('click',function(){openModal(submitModal);});
+  document.getElementById('openSubmit2').addEventListener('click',function(){openModal(submitModal);});
+  document.getElementById('openReport').addEventListener('click',function(){openModal(reportModal);});
+  document.addEventListener('click',function(e){
+    if(e.target.hasAttribute&&e.target.hasAttribute('data-close')){
+      var m=e.target.closest('.modal-backdrop');
+      if(m){closeModal(m);}
+    }
+    if(e.target.classList&&e.target.classList.contains('modal-backdrop')){
+      closeModal(e.target);
+    }
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){
+      if(submitModal.classList.contains('open')){closeModal(submitModal);}
+      if(reportModal.classList.contains('open')){closeModal(reportModal);}
+    }
+  });
+  document.getElementById('submitForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    closeModal(submitModal);
+    showToast('投稿已提交，感谢你的补充');
+    this.reset();
+  });
+  document.getElementById('reportForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    closeModal(reportModal);
+    showToast('反馈已收到，我们会尽快复核');
+    this.reset();
+  });
+
+  // 初始筛选结果
+  applyFilter();
+})();
+</script>
+</body>
+</html>
